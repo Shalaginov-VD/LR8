@@ -7,34 +7,119 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <TextView
-        android:id="@+id/response"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Response"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-    
     <EditText
-        android:id="@+id/editPoint"
+        android:id="@+id/editRus"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@+id/response"
+        android:inputType="number"
+        android:hint="Русский язык"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintTop_toBottomOf="@id/textGroup"
+        app:layout_constraintBottom_toTopOf="@id/editInform"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/editMath" />
+
+    <EditText
+        android:id="@+id/editMath"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Математика"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintTop_toBottomOf="@id/textGroup"
+        app:layout_constraintBottom_toTopOf="@id/editSocial"
+        app:layout_constraintStart_toEndOf="@+id/editRus"
         app:layout_constraintEnd_toEndOf="parent" />
-    
+
+    <EditText
+        android:id="@+id/editInform"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Информатика"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintTop_toBottomOf="@id/editRus"
+        app:layout_constraintBottom_toTopOf="@id/editChemistry"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/editSocial" />
+
+    <EditText
+        android:id="@+id/editSocial"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Обществознание"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintTop_toBottomOf="@id/editMath"
+        app:layout_constraintBottom_toTopOf="@id/editPhysics"
+        app:layout_constraintStart_toEndOf="@id/editInform"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/editChemistry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Химия"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintTop_toBottomOf="@id/editInform"
+        app:layout_constraintBottom_toTopOf="@id/editEng"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/editPhysics" />
+
+    <EditText
+        android:id="@+id/editPhysics"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Физика"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintTop_toBottomOf="@id/editSocial"
+        app:layout_constraintBottom_toTopOf="@id/editGeo"
+        app:layout_constraintStart_toEndOf="@id/editChemistry"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/editEng"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Английский язык"
+        android:inputType="number"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintBottom_toTopOf="@id/btnPost"
+        app:layout_constraintEnd_toStartOf="@id/editGeo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/editChemistry" />
+
+    <EditText
+        android:id="@+id/editGeo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="География"
+        android:backgroundTint="#1E4391"
+        app:layout_constraintTop_toBottomOf="@id/editPhysics"
+        app:layout_constraintBottom_toTopOf="@id/btnPost"
+        app:layout_constraintStart_toEndOf="@id/editEng"
+        app:layout_constraintEnd_toEndOf="parent" />
+
     <Button
         android:id="@+id/btnPost"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="POST"
-        app:layout_constraintTop_toBottomOf="@id/editPoint"
+        android:text="Показать результаты"
+        android:backgroundTint="#1E4391"
+        android:textSize="18sp"
+        android:paddingTop="30dp"
+        android:paddingBottom="30dp"
+        android:paddingEnd="50dp"
+        android:paddingStart="50dp"
+        android:layout_margin="10dp"
+        app:layout_constraintTop_toBottomOf="@id/editEng"
+        app:layout_constraintBottom_toTopOf="@id/textFIO"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent" />
-    
+        app:layout_constraintEnd_toEndOf="parent" />
+
     <TextView
         android:id="@+id/textGroup"
         android:layout_width="wrap_content"
@@ -44,8 +129,8 @@
         android:text="Т-423901-ИСТ"
         android:textColor="#ED190A"
         android:textSize="14sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
     <TextView
         android:id="@+id/textFIO"
@@ -58,6 +143,5 @@
         android:textSize="14sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
-
 
 </androidx.constraintlayout.widget.ConstraintLayout>
